@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">shazar</string>
+
+    <string name="myname">Shazar Abbas Niazi</string>
+
+    <string-array name="countrylist">
+        <item>Pakistan</item>
+        <item>India</item>
+        <item>UAE</item>
+        <item>KSA</item>
+    </string-array>
+</resources>

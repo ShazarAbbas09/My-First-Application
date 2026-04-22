@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/nametext"
+        android:background="#6C7373"
+        android:textColor="#0B0707"
+        android:textSize="30dp"
+        android:fontFamily="@font/myfont"
+        android:gravity="center"
+        android:text="CID Data"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <ImageView
+        android:paddingTop="20dp"
+        android:id="@+id/imageView"
+        android:layout_width="238dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:src="@drawable/cidlogo"/>
+
+    <TextView
+        android:id="@+id/infoText"
+        android:layout_width="358dp"
+        android:layout_height="wrap_content"
+        android:paddingLeft="35dp"
+        android:text="CID is one of India’s longest-running crime investigation shows, known for its intense cases and memorable characters like ACP Pradyuman, Abhijeet, and Daya. The series follows a team of officers who solve complex crimes using sharp observation, logical reasoning, and forensic science. Famous for its suspenseful storytelling and iconic moments like doors being dramatically broken down, CID has entertained audiences for years while promoting the importance of justice and truth."
+        android:textSize="18dp"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/butnback"
+        android:paddingHorizontal="20dp"
+        android:background="@drawable/btn_background"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:text="Back To MAin MEnu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
